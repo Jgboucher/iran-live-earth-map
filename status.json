@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "generated_utc": "2026-12-20T08:31:45.508609+00:00",
+  "generated_utc": "2026-12-20T14:48:14.766099+00:00",
   "source": "https://iranwarlive.com/feed.json",
   "source_title": "IranWarLive OSINT Machine Feed",
-  "source_last_updated": "2026-12-20T08:00:05.846Z",
+  "source_last_updated": "2026-12-20T14:00:05.696Z",
   "feed_items": 13,
   "mapped_confirmed_by_source_label": 0,
   "mapped_reported": 13,
