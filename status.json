@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "generated_utc": "2026-12-22T11:54:26.369546+00:00",
+  "generated_utc": "2026-12-22T18:59:43.075149+00:00",
   "source": "https://iranwarlive.com/feed.json",
   "source_title": "IranWarLive OSINT Machine Feed",
-  "source_last_updated": "2026-12-22T10:00:05.653Z",
-  "feed_items": 20,
+  "source_last_updated": "2026-12-22T16:00:06.119Z",
+  "feed_items": 23,
   "mapped_confirmed_by_source_label": 0,
-  "mapped_reported": 20,
+  "mapped_reported": 23,
   "skipped_missing_or_out_of_area_coordinates": 0,
   "refresh_target_seconds": 300,
   "note": "Polling every five minutes does not make the source itself update every five minutes."
